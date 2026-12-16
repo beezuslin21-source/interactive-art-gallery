@@ -274,6 +274,21 @@
       object-fit: contain;
       object-position: center;
     }
+
+    /* 前景人物頭部 */
+    .stage-person-head {
+      position: absolute;
+      z-index: 5;
+    
+      left: 50%;
+      bottom: 0;
+    
+      width: 300px;
+      height: auto;
+    
+      transform: translateX(-50%);
+      pointer-events: none;
+    }
     
     /* 詳情頁在小螢幕上的留白；不改變 1280 × 720 主畫布的構圖 */
     @media (max-width: 600px) {
@@ -314,6 +329,12 @@
             </div>
           </div>
         </div>
+        <!-- 前景人物頭部 -->
+        <img
+          class="stage-person-head"
+          src="./assets/人物頭部.webp"
+          alt=""
+        >
       </div>
     </section>
   </div>
